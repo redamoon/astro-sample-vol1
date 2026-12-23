@@ -1,15 +1,16 @@
+import type { Preview } from '@storybook/vue3-vite';
 import '../src/index.css';
-export const parameters = {
-  layout: 'fullscreen',
-  actions: { argTypesRegex: '^on[A-Z].*' },
-  controls: {
-    matchers: {
-      color: /(background|color)$/i,
-      date: /Date$/,
+
+const preview: Preview = {
+  parameters: {
+    layout: 'fullscreen',
+    controls: {
+      matchers: {
+        color: /(background|color)$/i,
+        date: /Date$/i,
+      },
     },
   },
 };
 
-export const decorators = [];
-
-export const globalTypes = {};
+export default preview;
