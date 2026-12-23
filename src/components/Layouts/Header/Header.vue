@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { Option } from './type';
-import { PropType } from 'vue';
+import type { Option } from './type';
+import type { PropType } from 'vue';
 const props = defineProps({
   title: {
     type: String as PropType<Option['title'] | ''>,

@@ -1,10 +1,10 @@
 {
-  "extends": "astro/tsconfigs/base",
+  "extends": "astro/tsconfigs/strict",
+  "include": [".astro/types.d.ts", "**/*"],
+  "exclude": ["dist", "storybook-static", "src/**/*.stories.ts"],
   "compilerOptions": {
     "jsx": "preserve",
     "allowJs": true,
-    "checkJs": false,
-    "importsNotUsedAsValues": "error",
-  },
-   "exclude": ["src/**/*.stories.ts"]
+    "checkJs": false
+  }
 }

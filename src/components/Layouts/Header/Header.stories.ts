@@ -1,6 +1,6 @@
 import type { Option } from './type';
 import Header from './Header.vue';
-import type { Meta, StoryObj } from '@storybook/vue3';
+import type { Meta, StoryObj } from '@storybook/vue3-vite';
 
 type Story = StoryObj<typeof Header>;
 
